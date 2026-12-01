@@ -1,0 +1,11 @@
+# Node.js dependencies
+node_modules/
+
+# Webpack output
+/dist/
+
+# npm logs
+npm-debug.log*
+
+# macOS metadata
+.DS_Store
